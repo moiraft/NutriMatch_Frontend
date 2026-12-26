@@ -29,7 +29,7 @@ class ChatError(Exception):
 
 
 def settings() -> str:
-    return NUTRI_CHAT_ENDPOINT
+    return f"NUTRI_CHAT_ENDPOINT{/chat_ai}"
 
 def load_json_safe(path: Path):
     if not path.exists():
