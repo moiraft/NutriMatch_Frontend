@@ -1,0 +1,2429 @@
+[
+    {
+        "_id": "product_001",
+        "brand": "仲安家",
+        "name": "仲安家葉黃素活力精華飲",
+        "category": "葉黃素",
+        "description": "富含游離型葉黃素與B群、牛磺酸，為學生、3C族與銀髮族提供全天候晶亮活力。",
+        "ingredients": [
+            "FloraGLO 游離型葉黃素",
+            "玉米黃素",
+            "牛磺酸",
+            "維生素B群"
+        ],
+        "usage": "飲用前搖一搖，開瓶即可飲用",
+        "recommended_time": "午餐飯後，每日1瓶",
+        "recommended": "6歲以上",
+        "image_url": "https://drive.google.com/thumbnail?id=1Ntcs9Lyqtv0LcC9AvllR3J6yCcEfx3w0&sz=w1000",
+        "safety_guardrails": {
+            "pregnancy_safe": "consult_doctor",
+            "breastfeeding_safe": "consult_doctor",
+            "anticoagulant_warning": false,
+            "hypoglycemic_warning": false,
+            "antibiotic_interval": false,
+            "kidney_caution": false,
+            "allergens": []
+        },
+        "precautions": [
+            "置於陰涼乾燥處",
+            "避免陽光直射",
+            "開瓶後請儘速飲用完畢"
+        ],
+        "recommended_detail": {
+            "target_audiences": [
+                "學生",
+                "孕產族群",
+                "3C依賴族",
+                "中高齡族群"
+            ],
+            "age_range": {
+                "min": 6,
+                "max": 999
+            }
+        },
+        "consumption_timing": [
+            "飯後"
+        ],
+        "dosage_form": "精華飲",
+        "metadata": {
+            "source_type": "product_material",
+            "updated_at": "2026-10-10T22:22:00Z"
+        }
+    },
+    {
+        "_id": "product_002",
+        "brand": "仲安家",
+        "name": "仲安家兒童葉黃飲",
+        "category": "兒童葉黃素",
+        "description": "專為1-6歲幼童調配，結合游離型葉黃素、DHA與蜂膠，守護孩童晶亮視野與防禦力。",
+        "ingredients": [
+            "FloraGLO 游離型葉黃素",
+            "DHA",
+            "維生素A",
+            "黑醋栗",
+            "蜂膠"
+        ],
+        "usage": "開封即飲用完畢",
+        "recommended_time": "飯後30分鐘，每日1包",
+        "recommended": "1至6歲",
+        "image_url": "https://drive.google.com/thumbnail?id=1ew3ngdRq_ArPf0TMIIoDrcvx2YezGcH6&sz=w1000",
+        "safety_guardrails": {
+            "pregnancy_safe": "consult_doctor",
+            "breastfeeding_safe": "consult_doctor",
+            "anticoagulant_warning": false,
+            "hypoglycemic_warning": false,
+            "antibiotic_interval": false,
+            "kidney_caution": false,
+            "allergens": []
+        },
+        "precautions": [
+            "置於陰涼乾燥處",
+            "避免陽光直射",
+            "撕開袋口請小心割傷"
+        ],
+        "recommended_detail": {
+            "target_audiences": [
+                "兒童"
+            ],
+            "age_range": {
+                "min": 1,
+                "max": 6
+            }
+        },
+        "consumption_timing": [
+            "飯後"
+        ],
+        "dosage_form": "精華飲",
+        "metadata": {
+            "source_type": "product_material",
+            "updated_at": "2026-10-10T22:22:00Z"
+        }
+    },
+    {
+        "_id": "product_003",
+        "brand": "仲安家",
+        "name": "仲安家葉黃素晶潤飲",
+        "category": "葉黃素",
+        "description": "黃金比例葉黃素搭配山桑子與透明質酸鈉，雙效滋潤，舒緩3C族與低頭族眼部疲勞。",
+        "ingredients": [
+            "FloraGLO 游離型葉黃素",
+            "玉米黃素",
+            "山桑子萃取物",
+            "維生素A",
+            "流行鏈球菌發酵物（含透明質酸鈉）"
+        ],
+        "usage": "開封後即可飲用",
+        "recommended_time": "飯後，每日1包",
+        "recommended": "6歲以上",
+        "image_url": "https://drive.google.com/thumbnail?id=1HRmdnEG-Y2L7tPpfihId6IFE26h6REN3&sz=w1000",
+        "safety_guardrails": {
+            "pregnancy_safe": "consult_doctor",
+            "breastfeeding_safe": "consult_doctor",
+            "anticoagulant_warning": false,
+            "hypoglycemic_warning": false,
+            "antibiotic_interval": false,
+            "kidney_caution": false,
+            "allergens": []
+        },
+        "precautions": [
+            "置於陰涼乾燥處",
+            "避免陽光直射",
+            "袋角銳利請注意安全"
+        ],
+        "recommended_detail": {
+            "target_audiences": [
+                "學生",
+                "3C依賴族",
+                "中高齡族群"
+            ],
+            "age_range": {
+                "min": 6,
+                "max": 999
+            }
+        },
+        "consumption_timing": [
+            "飯後"
+        ],
+        "dosage_form": "精華飲",
+        "metadata": {
+            "source_type": "product_material",
+            "updated_at": "2026-10-10T22:22:00Z"
+        }
+    },
+    {
+        "_id": "product_004",
+        "brand": "仲安家",
+        "name": "仲安家益生菌",
+        "category": "益生菌",
+        "description": "嚴選十大人體原生與植物菌種，搭配抗氧化包埋技術，維持腸道菌叢生態平衡。",
+        "ingredients": [
+            "植物乳桿菌",
+            "副乾酪乳桿菌",
+            "長雙歧桿菌",
+            "短乳桿菌",
+            "鼠李糖乳桿菌",
+            "雷特氏B菌",
+            "加氏乳桿菌",
+            "發酵乳桿菌",
+            "比菲德氏菌",
+            "乳酸乳球菌"
+        ],
+        "usage": "搭配開水食用或可直接食用",
+        "recommended_time": "早、晚各1包",
+        "recommended": "1歲以上",
+        "image_url": "https://drive.google.com/thumbnail?id=1JnVX0OJHttY08ke5rCkqCXCkBrqQuAGV&sz=w1000",
+        "safety_guardrails": {
+            "pregnancy_safe": "consult_doctor",
+            "breastfeeding_safe": "consult_doctor",
+            "anticoagulant_warning": false,
+            "hypoglycemic_warning": false,
+            "antibiotic_interval": true,
+            "kidney_caution": false,
+            "allergens": []
+        },
+        "precautions": [
+            "請勿以40℃以上熱水沖泡",
+            "置於陰涼乾燥處",
+            "避免陽光直射"
+        ],
+        "recommended_detail": {
+            "target_audiences": [
+                "兒童",
+                "外食族",
+                "中高齡族群"
+            ],
+            "age_range": {
+                "min": 1,
+                "max": 999
+            }
+        },
+        "consumption_timing": [
+            "空腹"
+        ],
+        "dosage_form": "膠囊",
+        "metadata": {
+            "source_type": "product_material",
+            "updated_at": "2026-10-10T22:22:00Z"
+        }
+    },
+    {
+        "_id": "product_005",
+        "brand": "仲安家",
+        "name": "仲安家舒暢益生菌",
+        "category": "益生菌",
+        "description": "十大優質好菌結合83種綜合蔬果酵素，促進腸道蠕動，幫助外食族順暢不卡關。",
+        "ingredients": [
+            "植物乳桿菌",
+            "副乾酪乳桿菌",
+            "長雙歧桿菌",
+            "短乳桿菌",
+            "鼠李糖乳桿菌",
+            "雷特氏B菌",
+            "加氏乳桿菌",
+            "發酵乳桿菌",
+            "比菲德氏菌",
+            "乳酸乳球菌",
+            "83種綜合蔬果酵素"
+        ],
+        "usage": "搭配開水食用或可直接食用",
+        "recommended_time": "每日1包",
+        "recommended": "1歲以上",
+        "image_url": "https://drive.google.com/thumbnail?id=18Ty7v5hrYk12ol5eRIX3JeSrkodxE4iF&sz=w1000",
+        "safety_guardrails": {
+            "pregnancy_safe": "consult_doctor",
+            "breastfeeding_safe": "consult_doctor",
+            "anticoagulant_warning": false,
+            "hypoglycemic_warning": false,
+            "antibiotic_interval": true,
+            "kidney_caution": false,
+            "allergens": []
+        },
+        "precautions": [
+            "請勿以40℃以上熱水沖泡",
+            "置於陰涼乾燥處",
+            "避免陽光直射"
+        ],
+        "recommended_detail": {
+            "target_audiences": [
+                "需滋補強身者",
+                "外食族",
+                "中高齡族群"
+            ],
+            "age_range": {
+                "min": 1,
+                "max": 999
+            }
+        },
+        "consumption_timing": [
+            "空腹"
+        ],
+        "dosage_form": "膠囊",
+        "metadata": {
+            "source_type": "product_material",
+            "updated_at": "2026-10-10T22:22:00Z"
+        }
+    },
+    {
+        "_id": "product_006",
+        "brand": "仲安家",
+        "name": "仲安家療肺草活氣飲",
+        "category": "呼吸保健",
+        "description": "融合療肺草、接骨木莓與桔梗萃取，打造全方位呼吸防護罩，保持順暢潤澤。",
+        "ingredients": [
+            "療肺草萃取物",
+            "接骨木莓濃縮粉",
+            "沙棘果萃取物",
+            "羅漢果萃取物",
+            "桔梗萃取物",
+            "專利半乳寡糖",
+            "巴西蘑菇菌絲體發酵濃縮液"
+        ],
+        "usage": "飲用前搖一搖，開瓶即可飲用",
+        "recommended_time": "早晚各1罐",
+        "recommended": "6歲以上",
+        "image_url": "https://drive.google.com/thumbnail?id=1Z4x90g4j0ljMmv0k96CiETfMoefOcrPq&sz=w1000",
+        "safety_guardrails": {
+            "pregnancy_safe": "consult_doctor",
+            "breastfeeding_safe": "consult_doctor",
+            "anticoagulant_warning": false,
+            "hypoglycemic_warning": false,
+            "antibiotic_interval": false,
+            "kidney_caution": false,
+            "allergens": []
+        },
+        "precautions": [
+            "置於陰涼乾燥處",
+            "避免陽光直射",
+            "沉澱物為天然萃取物屬正常現象"
+        ],
+        "recommended_detail": {
+            "target_audiences": [
+                "全齡族群"
+            ],
+            "age_range": {
+                "min": 6,
+                "max": 999
+            }
+        },
+        "consumption_timing": [
+            "隨時"
+        ],
+        "dosage_form": "精華飲",
+        "metadata": {
+            "source_type": "product_material",
+            "updated_at": "2026-10-10T22:22:00Z"
+        }
+    },
+    {
+        "_id": "product_007",
+        "brand": "仲安家",
+        "name": "仲安家夜安飲Plus",
+        "category": "睡眠保健",
+        "description": "含有高濃度GABA、色胺酸與香蜂草萃取，幫助舒緩壓力、放鬆身心，提升睡眠品質。",
+        "ingredients": [
+            "麩胺酸發酵物（含GABA）",
+            "香蜂草萃取物",
+            "維生素B6",
+            "L-色胺酸",
+            "茶胺酸",
+            "海藻鈣",
+            "番紅花萃取物"
+        ],
+        "usage": "開封後即可飲用",
+        "recommended_time": "睡前30分鐘，每日1包",
+        "recommended": "18歲以上",
+        "image_url": "https://drive.google.com/thumbnail?id=1dcc5ij-wgWsugQh7nhcJd8PzBrFJxStM&sz=w1000",
+        "safety_guardrails": {
+            "pregnancy_safe": "consult_doctor",
+            "breastfeeding_safe": "consult_doctor",
+            "anticoagulant_warning": false,
+            "hypoglycemic_warning": false,
+            "antibiotic_interval": false,
+            "kidney_caution": false,
+            "allergens": []
+        },
+        "precautions": [
+            "懷孕、哺乳婦女或服用藥物者請先諮詢醫師",
+            "置於陰涼乾燥處",
+            "避免陽光直射"
+        ],
+        "recommended_detail": {
+            "target_audiences": [
+                "久坐熬夜族",
+                "上班族",
+                "中高齡族群"
+            ],
+            "age_range": {
+                "min": 18,
+                "max": 999
+            }
+        },
+        "consumption_timing": [
+            "睡前"
+        ],
+        "dosage_form": "精華飲",
+        "metadata": {
+            "source_type": "product_material",
+            "updated_at": "2026-10-10T22:22:00Z"
+        }
+    },
+    {
+        "_id": "product_008",
+        "brand": "仲安家",
+        "name": "仲安家苦瓜胜肽x紅麴膠囊",
+        "category": "代謝保健",
+        "description": "專利苦瓜定序19肽結合優質紅麴與Q10，幫助促進新陳代謝、調節體質。",
+        "ingredients": [
+            "Insumate 苦瓜定序19肽",
+            "HPMF 超級類黃酮",
+            "紅麴",
+            "納豆發酵物",
+            "吡啶甲酸鉻",
+            "輔酵素Q10",
+            "葡萄籽萃取物"
+        ],
+        "usage": "搭配溫開水食用",
+        "recommended_time": "晚餐飯後，每日2顆",
+        "recommended": "15歲以上",
+        "image_url": "https://drive.google.com/thumbnail?id=1ypcoZnL2pf5ClIrM6RWXjBBsbIBjsHry&sz=w1000",
+        "safety_guardrails": {
+            "pregnancy_safe": "avoid",
+            "breastfeeding_safe": "avoid",
+            "anticoagulant_warning": true,
+            "hypoglycemic_warning": true,
+            "antibiotic_interval": false,
+            "kidney_caution": false,
+            "allergens": []
+        },
+        "precautions": [
+            "每日不得超過2顆",
+            "15歲以下、孕婦及服用抗凝血藥物者不宜食用",
+            "置於陰涼乾燥處"
+        ],
+        "recommended_detail": {
+            "target_audiences": [
+                "需滋補強身者"
+            ],
+            "age_range": {
+                "min": 15,
+                "max": 999
+            }
+        },
+        "consumption_timing": [
+            "飯後"
+        ],
+        "dosage_form": "膠囊",
+        "metadata": {
+            "source_type": "product_material",
+            "updated_at": "2026-10-10T22:22:00Z"
+        }
+    },
+    {
+        "_id": "product_009",
+        "brand": "仲安家",
+        "name": "仲安家Antromax®牛樟芝菌絲體膠囊",
+        "category": "牛樟芝",
+        "description": "高效固態發酵牛樟芝菌絲體，榮獲小綠人護肝認證，為熬夜上班族補給體力、滋補強身。",
+        "ingredients": [
+            "Antromax 牛樟芝菌絲體"
+        ],
+        "usage": "搭配開水食用",
+        "recommended_time": "三餐飯後，各1顆",
+        "recommended": "12歲以上",
+        "image_url": "https://drive.google.com/thumbnail?id=1elmllIB4LQBNK6CJ81CbnUoYoDCVj4a1&sz=w1000",
+        "safety_guardrails": {
+            "pregnancy_safe": "consult_doctor",
+            "breastfeeding_safe": "consult_doctor",
+            "anticoagulant_warning": false,
+            "hypoglycemic_warning": false,
+            "antibiotic_interval": false,
+            "kidney_caution": true,
+            "allergens": []
+        },
+        "precautions": [
+            "嬰幼兒、孕婦、哺餵母乳者如欲食用，請諮詢醫師",
+            "置於陰涼乾燥處"
+        ],
+        "recommended_detail": {
+            "target_audiences": [
+                "需滋補強身者"
+            ],
+            "age_range": {
+                "min": 12,
+                "max": 999
+            }
+        },
+        "consumption_timing": [
+            "飯後"
+        ],
+        "dosage_form": "膠囊",
+        "metadata": {
+            "source_type": "product_material",
+            "updated_at": "2026-10-10T22:22:00Z"
+        }
+    },
+    {
+        "_id": "product_010",
+        "brand": "仲安家",
+        "name": "仲安家御燕窩/臻燕窩/品燕窩",
+        "category": "燕窩",
+        "description": "100%天然越南野生金絲燕窩，手工挑毛保留完整燕盞，溫潤滋補，呵護全家健康與美麗。",
+        "ingredients": [
+            "天然燕盞",
+            "蛋白質",
+            "醣蛋白",
+            "微量元素"
+        ],
+        "usage": "開封後即可飲用",
+        "recommended_time": "每日早晨空腹飲用",
+        "recommended": "3歲以上",
+        "image_url": "https://drive.google.com/thumbnail?id=1hJPAxq5N6Vab6iabyvq6_6-Kf7JHyBxc&sz=w1000",
+        "safety_guardrails": {
+            "pregnancy_safe": "consult_doctor",
+            "breastfeeding_safe": "consult_doctor",
+            "anticoagulant_warning": false,
+            "hypoglycemic_warning": false,
+            "antibiotic_interval": false,
+            "kidney_caution": false,
+            "allergens": [
+                "燕窩"
+            ]
+        },
+        "precautions": [
+            "開瓶後請冷藏並於24小時內食用完畢",
+            "對燕窩過敏者請先諮詢專業醫師"
+        ],
+        "recommended_detail": {
+            "target_audiences": [
+                "孕產族群",
+                "美妍保養者",
+                "兒童",
+                "中高齡族群"
+            ],
+            "age_range": {
+                "min": 3,
+                "max": 999
+            }
+        },
+        "consumption_timing": [
+            "空腹"
+        ],
+        "dosage_form": "精華飲",
+        "metadata": {
+            "source_type": "product_material",
+            "updated_at": "2026-10-10T22:22:00Z"
+        }
+    },
+    {
+        "_id": "product_011",
+        "brand": "仲安家",
+        "name": "仲安家UC-II®關健守護",
+        "category": "關節保健",
+        "description": "專利UC-II結合透明質酸鈉與軟骨素，維持關節靈活順暢，運動族與銀髮族必備保養。",
+        "ingredients": [
+            "UC-II 非變性二型膠原蛋白",
+            "專利納豆發酵維生素K2",
+            "軟骨素",
+            "流行鏈球菌發酵物（含透明質酸鈉）",
+            "紅藻鈣",
+            "葡萄糖胺",
+            "維生素D3"
+        ],
+        "usage": "搭配溫開水食用",
+        "recommended_time": "早或午餐飯後，每日2顆",
+        "recommended": "12歲以上",
+        "image_url": "https://drive.google.com/thumbnail?id=1USf3X0OmUue7QbVRj4YpTQdbqsxumqOf&sz=w1000",
+        "safety_guardrails": {
+            "pregnancy_safe": "consult_doctor",
+            "breastfeeding_safe": "consult_doctor",
+            "anticoagulant_warning": true,
+            "hypoglycemic_warning": false,
+            "antibiotic_interval": false,
+            "kidney_caution": false,
+            "allergens": [
+                "甲殼類"
+            ]
+        },
+        "precautions": [
+            "每日不得超過2顆",
+            "置於陰涼乾燥處",
+            "避免陽光直射"
+        ],
+        "recommended_detail": {
+            "target_audiences": [
+                "久坐熬夜族",
+                "需滋補強身者",
+                "運動族",
+                "中高齡族群"
+            ],
+            "age_range": {
+                "min": 12,
+                "max": 999
+            }
+        },
+        "consumption_timing": [
+            "飯後"
+        ],
+        "dosage_form": "膠囊",
+        "metadata": {
+            "source_type": "product_material",
+            "updated_at": "2026-10-10T22:22:00Z"
+        }
+    },
+    {
+        "_id": "product_012",
+        "brand": "仲安家",
+        "name": "仲安家美妍膠原飲",
+        "category": "膠原蛋白",
+        "description": "高單位小分子魚膠原蛋白結合玄米神經醯胺，由內而外深層補水，打造彈潤光澤肌。",
+        "ingredients": [
+            "小分子魚膠原蛋白",
+            "日本專利玄米萃取物（含神經醯胺）",
+            "流行鏈球菌發酵物（含透明質酸鈉）",
+            "維生素C",
+            "紅石榴萃取物"
+        ],
+        "usage": "開封後即可飲用",
+        "recommended_time": "飯前飯後均可，每日1瓶",
+        "recommended": "12歲以上",
+        "image_url": "https://drive.google.com/thumbnail?id=19N5xn2kpm3wxv5IeWL1Wur1vLWVWHZJ1&sz=w1000",
+        "safety_guardrails": {
+            "pregnancy_safe": "consult_doctor",
+            "breastfeeding_safe": "consult_doctor",
+            "anticoagulant_warning": false,
+            "hypoglycemic_warning": false,
+            "antibiotic_interval": false,
+            "kidney_caution": false,
+            "allergens": [
+                "魚類"
+            ]
+        },
+        "precautions": [
+            "對魚類過敏者不宜食用",
+            "置於陰涼乾燥處",
+            "避免陽光直射"
+        ],
+        "recommended_detail": {
+            "target_audiences": [
+                "運動族",
+                "美妍保養者",
+                "中高齡族群"
+            ],
+            "age_range": {
+                "min": 12,
+                "max": 999
+            }
+        },
+        "consumption_timing": [
+            "飯後"
+        ],
+        "dosage_form": "精華飲",
+        "metadata": {
+            "source_type": "product_material",
+            "updated_at": "2026-10-10T22:22:00Z"
+        }
+    },
+    {
+        "_id": "product_013",
+        "brand": "仲安家",
+        "name": "晶鑽生醫X仲安家 魚子松露深海緊緻活顏系列",
+        "category": "肌膚保養",
+        "description": "頂級鱘魚子與白松露萃取精華，專為抗老與肌膚修護設計，淡化細紋，煥發奢華光采。",
+        "ingredients": [
+            "鱘魚子萃取",
+            "白松露萃取",
+            "有機洋甘菊",
+            "極地雪藻",
+            "生命樹",
+            "端粒酶",
+            "白藜蘆醇",
+            "生育酚",
+            "燕麥油",
+            "科技胜肽",
+            "金箔"
+        ],
+        "usage": "取適量塗抹於肌膚活化緊實",
+        "recommended_time": "早晚清潔肌膚後使用",
+        "recommended": "成人",
+        "image_url": "https://drive.google.com/thumbnail?id=16a0cZgGWm2e7dPCnzUcUrMpnFRa4PnPl&sz=w1000",
+        "safety_guardrails": {
+            "pregnancy_safe": "safe",
+            "breastfeeding_safe": "safe",
+            "anticoagulant_warning": false,
+            "hypoglycemic_warning": false,
+            "antibiotic_interval": false,
+            "kidney_caution": false,
+            "allergens": [
+                "魚類"
+            ]
+        },
+        "precautions": [
+            "僅供外用，避免接觸眼睛",
+            "使用後若有不適請立即停止使用並諮詢皮膚科醫師"
+        ],
+        "recommended_detail": {
+            "target_audiences": [
+                "美妍保養者"
+            ],
+            "age_range": {
+                "min": 18,
+                "max": 999
+            }
+        },
+        "consumption_timing": [],
+        "dosage_form": "保養品",
+        "metadata": {
+            "source_type": "product_material",
+            "updated_at": "2026-10-10T22:22:00Z"
+        }
+    },
+    {
+        "_id": "product_014",
+        "brand": "仲安家",
+        "name": "仲安家美妍膠原飲light",
+        "category": "膠原蛋白",
+        "description": "清爽無負擔膠原粉包，含有5000mg魚膠原胜肽與綜合莓果萃取，隨身攜帶輕鬆維持好氣色。",
+        "ingredients": [
+            "小分子魚膠原胜肽",
+            "日本專利玄米萃取物（含神經醯胺）",
+            "流行鏈球菌發酵物（含透明質酸鈉）",
+            "專利紅石榴萃取物",
+            "莓果萃取物",
+            "維生素C"
+        ],
+        "usage": "開封後即可飲用",
+        "recommended_time": "早餐或午餐飯後，每日1包",
+        "recommended": "12歲以上",
+        "image_url": "https://drive.google.com/thumbnail?id=1GhiiCq8hXumrMoaCyv0eGjTwZzAHCTMI&sz=w1000",
+        "safety_guardrails": {
+            "pregnancy_safe": "consult_doctor",
+            "breastfeeding_safe": "consult_doctor",
+            "anticoagulant_warning": false,
+            "hypoglycemic_warning": false,
+            "antibiotic_interval": false,
+            "kidney_caution": false,
+            "allergens": [
+                "魚類"
+            ]
+        },
+        "precautions": [
+            "對魚類過敏者不宜食用",
+            "置於陰涼乾燥處",
+            "撕開時注意邊角"
+        ],
+        "recommended_detail": {
+            "target_audiences": [
+                "運動族",
+                "美妍保養者",
+                "中高齡族群"
+            ],
+            "age_range": {
+                "min": 12,
+                "max": 999
+            }
+        },
+        "consumption_timing": [
+            "飯後"
+        ],
+        "dosage_form": "精華飲",
+        "metadata": {
+            "source_type": "product_material",
+            "updated_at": "2026-10-10T22:22:00Z"
+        }
+    },
+    {
+        "_id": "product_015",
+        "brand": "仲安家",
+        "name": "仲安家常溫滴雞精",
+        "category": "滴雞精",
+        "description": "嚴選100天紅羽土雞慢火粹取，富含9種必需胺基酸，溫補養生，適合孕產婦、病後與長輩調養。",
+        "ingredients": [
+            "紅羽土雞滴雞精",
+            "9種必需胺基酸"
+        ],
+        "usage": "隔水加熱3−5分鐘或倒入碗中加熱飲用",
+        "recommended_time": "早餐飯前及下午五點前飲用",
+        "recommended": "2歲以上",
+        "image_url": "https://drive.google.com/thumbnail?id=1a0t41WDs7Uar2v0DC5x4de4PMRkzI48K&sz=w1000",
+        "safety_guardrails": {
+            "pregnancy_safe": "safe",
+            "breastfeeding_safe": "safe",
+            "anticoagulant_warning": false,
+            "hypoglycemic_warning": false,
+            "antibiotic_interval": false,
+            "kidney_caution": true,
+            "allergens": []
+        },
+        "precautions": [
+            "痛風、高血壓及腎臟病患者諮詢醫師後食用",
+            "加熱後注意燙口"
+        ],
+        "recommended_detail": {
+            "target_audiences": [
+                "需滋補強身者",
+                "孕產族群",
+                "兒童",
+                "中高齡族群"
+            ],
+            "age_range": {
+                "min": 2,
+                "max": 999
+            }
+        },
+        "consumption_timing": [
+            "隨時"
+        ],
+        "dosage_form": "精華飲",
+        "metadata": {
+            "source_type": "product_material",
+            "updated_at": "2026-10-10T22:22:00Z"
+        }
+    },
+    {
+        "_id": "product_016",
+        "brand": "仲安家",
+        "name": "ULTRA FISH OIL 頂極魚油",
+        "category": "高濃度魚油",
+        "description": "93%高純度rTG型態深海魚油，富含高濃度EPA與DHA，循環順暢、維持全家人思緒敏捷。",
+        "ingredients": [
+            "Omega-3魚油",
+            "EPA",
+            "DHA"
+        ],
+        "usage": "搭配溫開水食用",
+        "recommended_time": "午餐飯後，每日2顆",
+        "recommended": "3歲以上",
+        "image_url": "https://drive.google.com/thumbnail?id=11d80VOpdxmFDUXIBat0Vs1TiGHc3KJ-Z&sz=w1000",
+        "safety_guardrails": {
+            "pregnancy_safe": "consult_doctor",
+            "breastfeeding_safe": "consult_doctor",
+            "anticoagulant_warning": true,
+            "hypoglycemic_warning": false,
+            "antibiotic_interval": false,
+            "kidney_caution": false,
+            "allergens": [
+                "魚類"
+            ]
+        },
+        "precautions": [
+            "凝血功能不佳或正在服用抗凝血藥物者，請先諮詢醫師",
+            "置於陰涼乾燥處"
+        ],
+        "recommended_detail": {
+            "target_audiences": [
+                "全齡族群"
+            ],
+            "age_range": {
+                "min": 3,
+                "max": 999
+            }
+        },
+        "consumption_timing": [
+            "飯後"
+        ],
+        "dosage_form": "膠囊",
+        "metadata": {
+            "source_type": "product_material",
+            "updated_at": "2026-10-10T22:22:00Z"
+        }
+    },
+    {
+        "_id": "product_017",
+        "brand": "仲安家",
+        "name": "仲安家匠心黑蒜精",
+        "category": "黑蒜精",
+        "description": "選用台灣在地大蒜經100天低溫熟成，釋放豐富蒜素與胺基酸，溫和不辛辣，補給充沛精力。",
+        "ingredients": [
+            "台灣黑蒜精",
+            "蒜素",
+            "18種小分子胺基酸"
+        ],
+        "usage": "開封後即可飲用",
+        "recommended_time": "午餐飯前，每日1瓶",
+        "recommended": "6歲以上",
+        "image_url": "https://drive.google.com/thumbnail?id=1YqwATS_RyeA1bJ6zQS3j_R7SrxAjiUNC&sz=w1000",
+        "safety_guardrails": {
+            "pregnancy_safe": "consult_doctor",
+            "breastfeeding_safe": "consult_doctor",
+            "anticoagulant_warning": false,
+            "hypoglycemic_warning": false,
+            "antibiotic_interval": false,
+            "kidney_caution": false,
+            "allergens": []
+        },
+        "precautions": [
+            "置於陰涼乾燥處",
+            "避免陽光直射",
+            "孕婦及特殊體質者請先諮詢醫師"
+        ],
+        "recommended_detail": {
+            "target_audiences": [
+                "外食族",
+                "需滋補強身者",
+                "中高齡族群"
+            ],
+            "age_range": {
+                "min": 6,
+                "max": 999
+            }
+        },
+        "consumption_timing": [
+            "飯後"
+        ],
+        "dosage_form": "精華飲",
+        "metadata": {
+            "source_type": "product_material",
+            "updated_at": "2026-10-10T22:22:00Z"
+        }
+    },
+    {
+        "_id": "product_018",
+        "brand": "仲安家",
+        "name": "仲安家植萃順酵凍",
+        "category": "順暢酵素",
+        "description": "結合香檬醱酵液與20種蔬果精華，美味Q彈果凍口感，幫助消化、維持排便順暢。",
+        "ingredients": [
+            "MFS醱酵萃取",
+            "Hiravone台灣香檬醱酵液",
+            "20種蔬果醱酵精華",
+            "望江南萃取物"
+        ],
+        "usage": "開封即可咀嚼食用",
+        "recommended_time": "餐後，每日1−2包",
+        "recommended": "6歲以上",
+        "image_url": "https://drive.google.com/thumbnail?id=1o-G7g5icl8zFm2pC-5OQzcUNVuAaqXCJ&sz=w1000",
+        "safety_guardrails": {
+            "pregnancy_safe": "avoid",
+            "breastfeeding_safe": "avoid",
+            "anticoagulant_warning": false,
+            "hypoglycemic_warning": false,
+            "antibiotic_interval": false,
+            "kidney_caution": false,
+            "allergens": []
+        },
+        "precautions": [
+            "請細嚼慢嚥，避免噎到",
+            "老人及幼童食用時請大人陪同"
+        ],
+        "recommended_detail": {
+            "target_audiences": [
+                "需滋補強身者"
+            ],
+            "age_range": {
+                "min": 6,
+                "max": 999
+            }
+        },
+        "consumption_timing": [
+            "飯後"
+        ],
+        "dosage_form": "果凍",
+        "metadata": {
+            "source_type": "product_material",
+            "updated_at": "2026-10-10T22:22:00Z"
+        }
+    },
+    {
+        "_id": "product_019",
+        "brand": "仲安家",
+        "name": "仲安家薑黃葛根飲",
+        "category": "薑黃",
+        "description": "鮮黃色的飲品，好像喝下太陽的活力！融合葛根與微米化薑黃素，應酬加班必備神助手。",
+        "ingredients": [
+            "葛根",
+            "薑黃素",
+            "穀胱甘肽GSH",
+            "枳椇子"
+        ],
+        "usage": "開封後即可飲用",
+        "recommended_time": "飯後，每日1包",
+        "recommended": "12歲以上",
+        "image_url": "https://drive.google.com/thumbnail?id=1ggVvPRZxHLbCc4pfF_UL9bHz2nh68ErW&sz=w1000",
+        "safety_guardrails": {
+            "pregnancy_safe": "consult_doctor",
+            "breastfeeding_safe": "consult_doctor",
+            "anticoagulant_warning": true,
+            "hypoglycemic_warning": false,
+            "antibiotic_interval": false,
+            "kidney_caution": false,
+            "allergens": []
+        },
+        "precautions": [
+            "每日不得超過2包",
+            "置於陰涼乾燥處",
+            "避免陽光直射"
+        ],
+        "recommended_detail": {
+            "target_audiences": [
+                "久坐熬夜族"
+            ],
+            "age_range": {
+                "min": 12,
+                "max": 999
+            }
+        },
+        "consumption_timing": [
+            "飯後"
+        ],
+        "dosage_form": "精華飲",
+        "metadata": {
+            "source_type": "product_material",
+            "updated_at": "2026-10-10T22:22:00Z"
+        }
+    },
+    {
+        "_id": "product_020",
+        "brand": "仲安家",
+        "name": "仲安家4D防護醫療級口罩 (耀石黑)",
+        "category": "醫療口罩",
+        "description": "立體4D貼合剪裁，HEPA級高防護濾網，搭配MD雙鋼印台灣製造，提供舒適安全的呼吸防護。",
+        "ingredients": [
+            "防水不織布",
+            "熔噴不織布",
+            "親膚不織布"
+        ],
+        "usage": "配戴於口鼻部，個人一次性使用",
+        "recommended_time": "出入公共場所或需要防護時配戴",
+        "recommended": "成人",
+        "image_url": "https://drive.google.com/thumbnail?id=16S_xlFV55T5_7KYZc7506ZcqqtlNIXPw&sz=w1000",
+        "safety_guardrails": {
+            "pregnancy_safe": "safe",
+            "breastfeeding_safe": "safe",
+            "anticoagulant_warning": false,
+            "hypoglycemic_warning": false,
+            "antibiotic_interval": false,
+            "kidney_caution": false,
+            "allergens": []
+        },
+        "precautions": [
+            "本產品為一次性使用，請勿洗滌重複配戴",
+            "丟棄時請由內向外對摺並丟入垃圾桶"
+        ],
+        "recommended_detail": {
+            "target_audiences": [],
+            "age_range": {
+                "min": 18,
+                "max": 999
+            }
+        },
+        "consumption_timing": [],
+        "dosage_form": "醫療用品",
+        "metadata": {
+            "source_type": "product_material",
+            "updated_at": "2026-10-10T22:22:00Z"
+        }
+    },
+    {
+        "_id": "product_021",
+        "brand": "仲安家",
+        "name": "仲安家SDC抑菌噴霧組",
+        "category": "抑菌噴霧",
+        "description": "獨家專利檸檬酸銀技術，30秒內有效抑菌並形成24小時保護膜，無酒精安全不刺激。",
+        "ingredients": [
+            "檸檬酸銀"
+        ],
+        "usage": "使用前搖勻，噴灑於需要消毒的表面經搓揉或擦乾",
+        "recommended_time": "需要環境消毒或表面抑菌時使用",
+        "recommended": "全族群環境適用",
+        "image_url": "https://drive.google.com/thumbnail?id=18QjvCV-LlWMrDlVPOcBk2VQCgjS0Yc7p&sz=w1000",
+        "safety_guardrails": {
+            "pregnancy_safe": "safe",
+            "breastfeeding_safe": "safe",
+            "anticoagulant_warning": false,
+            "hypoglycemic_warning": false,
+            "antibiotic_interval": false,
+            "kidney_caution": false,
+            "allergens": []
+        },
+        "precautions": [
+            "僅供環境清潔使用，請勿食用",
+            "若不慎接觸眼睛請用大量清水沖洗"
+        ],
+        "recommended_detail": {
+            "target_audiences": [],
+            "age_range": {}
+        },
+        "consumption_timing": [],
+        "dosage_form": "消毒用品",
+        "metadata": {
+            "source_type": "product_material",
+            "updated_at": "2026-10-10T22:22:00Z"
+        }
+    },
+    {
+        "_id": "vitabox_001",
+        "brand": "VITABOX",
+        "name": "【晶亮n®】FloraGLO® 游離型葉黃素+雙重花青素+番茄萃取物",
+        "category": "葉黃素",
+        "description": "高階頂級護眼晶亮配方，結合游離型葉黃素、雙重花青素與番茄萃取物，守護靈魂之窗。",
+        "ingredients": [
+            "FloraGLO® 游離型葉黃素",
+            "玉米黃素",
+            "雙重花青素（智利酒果+山桑子）",
+            "番茄萃取物（含茄紅素）"
+        ],
+        "usage": "搭配溫開水食用",
+        "recommended_time": "飯後，每日1顆",
+        "recommended": "6歲以上（學生、3C重度使用者、銀髮族）",
+        "image_url": "https://drive.google.com/thumbnail?id=1Cz1SJHJRIbThQ02r5viUia7EaUlmlzE5&sz=w1000",
+        "safety_guardrails": {
+            "pregnancy_safe": "consult_doctor",
+            "breastfeeding_safe": "consult_doctor",
+            "anticoagulant_warning": false,
+            "hypoglycemic_warning": false,
+            "antibiotic_interval": false,
+            "kidney_caution": false,
+            "allergens": []
+        },
+        "precautions": [
+            "請放置於陰涼乾燥處，避免陽光直射",
+            "孕婦、哺乳婦女或特殊疾病患者食用前請諮詢醫師"
+        ],
+        "recommended_detail": {
+            "target_audiences": [
+                "學生",
+                "3C依賴族",
+                "中高齡族群"
+            ],
+            "age_range": {
+                "min": 6,
+                "max": 999
+            }
+        },
+        "consumption_timing": [
+            "飯後"
+        ],
+        "dosage_form": "膠囊",
+        "metadata": {
+            "source_type": "product_material",
+            "updated_at": "2026-10-10T22:22:00Z"
+        }
+    },
+    {
+        "_id": "vitabox_002",
+        "brand": "VITABOX",
+        "name": "【晶亮專科】7合1 FloraGLO® 游離型葉黃素+玉米黃素+雙重花青素",
+        "category": "葉黃素",
+        "description": "經典 5:1 黃金比例葉黃素加玉米黃素，複合雙重花青素，舒適晶亮超有感。",
+        "ingredients": [
+            "FloraGLO® 游離型葉黃素",
+            "ZeaONE® 玉米黃素",
+            "智利酒果萃取物",
+            "山桑子萃取物",
+            "鋅",
+            "硒"
+        ],
+        "usage": "搭配溫開水食用",
+        "recommended_time": "飯後，每日1顆",
+        "recommended": "6歲以上（上班族、讀書學生、長輩）",
+        "image_url": "https://drive.google.com/thumbnail?id=1XAPZg9CgKenaxX4sH6w8z_0k7hWAPtZt&sz=w1000",
+        "safety_guardrails": {
+            "pregnancy_safe": "consult_doctor",
+            "breastfeeding_safe": "consult_doctor",
+            "anticoagulant_warning": false,
+            "hypoglycemic_warning": false,
+            "antibiotic_interval": false,
+            "kidney_caution": false,
+            "allergens": []
+        },
+        "precautions": [
+            "請放置於陰涼乾燥處，避免高溫潮濕",
+            "請依建議用量食用，多食無益"
+        ],
+        "recommended_detail": {
+            "target_audiences": [
+                "上班族",
+                "學生",
+                "中高齡族群"
+            ],
+            "age_range": {
+                "min": 6,
+                "max": 999
+            }
+        },
+        "consumption_timing": [
+            "飯後"
+        ],
+        "dosage_form": "膠囊",
+        "metadata": {
+            "source_type": "product_material",
+            "updated_at": "2026-10-10T22:22:00Z"
+        }
+    },
+    {
+        "_id": "vitabox_003",
+        "brand": "VITABOX",
+        "name": "【順暢專科】LP28 超有感複合 300 億益生菌+綜合消化酵素",
+        "category": "益生菌",
+        "description": "高菌數專利 LP28 益生菌搭配綜合消化酵素，促進腸道蠕動、幫助排便順暢。",
+        "ingredients": [
+            "LP28 專利乳酸菌",
+            "複合 300 億益生菌",
+            "綜合消化酵素",
+            "益生質（半乳寡糖、水溶性膳食纖維）"
+        ],
+        "usage": "搭配溫開水食用或直接食用",
+        "recommended_time": "早起空腹或睡前，每日1包",
+        "recommended": "1歲以上（排便不順者、外食族、長輩）",
+        "image_url": "https://drive.google.com/thumbnail?id=1LZPXcY01PoOskrf5cATFy5y51heZOuEg&sz=w1000",
+        "safety_guardrails": {
+            "pregnancy_safe": "consult_doctor",
+            "breastfeeding_safe": "consult_doctor",
+            "anticoagulant_warning": false,
+            "hypoglycemic_warning": false,
+            "antibiotic_interval": true,
+            "kidney_caution": false,
+            "allergens": [
+                "牛奶"
+            ]
+        },
+        "precautions": [
+            "避免與抗生素同時食用，建議間隔2小時以上",
+            "請置於陰涼避光處保存"
+        ],
+        "recommended_detail": {
+            "target_audiences": [
+                "需滋補強身者",
+                "外食族",
+                "中高齡族群"
+            ],
+            "age_range": {
+                "min": 1,
+                "max": 999
+            }
+        },
+        "consumption_timing": [
+            "空腹",
+            "睡前"
+        ],
+        "dosage_form": "膠囊",
+        "metadata": {
+            "source_type": "product_material",
+            "updated_at": "2026-10-10T22:22:00Z"
+        }
+    },
+    {
+        "_id": "vitabox_004",
+        "brand": "VITABOX",
+        "name": "【自衡專科】V-GLP1® 專利益生菌+葡萄萃取粉+醣化橙皮苷",
+        "category": "益生菌",
+        "description": "獨家專利益生菌搭配多酚萃取，調節生理機能，幫助維持體態平衡與代謝自衡。",
+        "ingredients": [
+            "V-GLP1® 專利益生菌",
+            "專利葡萄萃取粉",
+            "醣化橙皮苷",
+            "膳食纖維"
+        ],
+        "usage": "搭配溫開水食用",
+        "recommended_time": "餐後，每日1包",
+        "recommended": "15歲以上（欲維持體態者、餐餐外食族）",
+        "image_url": "https://drive.google.com/thumbnail?id=18BzZ6_So4r81jrmZXhvibBFIjf5cracS&sz=w1000",
+        "safety_guardrails": {
+            "pregnancy_safe": "consult_doctor",
+            "breastfeeding_safe": "consult_doctor",
+            "anticoagulant_warning": false,
+            "hypoglycemic_warning": false,
+            "antibiotic_interval": true,
+            "kidney_caution": false,
+            "allergens": []
+        },
+        "precautions": [
+            "請放置於陰涼乾燥處",
+            "懷孕或特殊體質者食用前請先諮詢醫療專業人員"
+        ],
+        "recommended_detail": {
+            "target_audiences": [
+                "需滋補強身者",
+                "外食族"
+            ],
+            "age_range": {
+                "min": 15,
+                "max": 999
+            }
+        },
+        "consumption_timing": [
+            "飯後"
+        ],
+        "dosage_form": "粉包",
+        "metadata": {
+            "source_type": "product_material",
+            "updated_at": "2026-10-10T22:22:00Z"
+        }
+    },
+    {
+        "_id": "vitabox_005",
+        "brand": "VITABOX",
+        "name": "【抗疲勞專科】TWK10® 乳酸菌膠囊",
+        "category": "益生菌",
+        "description": "健字號認證抗疲勞專科，來自台灣奧運選手菌株，有效提升耐力與體力。",
+        "ingredients": [
+            "TWK10® 專利植物乳桿菌"
+        ],
+        "usage": "搭配溫開水食用",
+        "recommended_time": "每日1-2顆",
+        "recommended": "12歲以上（運動健身族、高強度工作者）",
+        "image_url": "https://drive.google.com/thumbnail?id=1kG60uuzNNYpH1ELFMDAb4E7ofQUWuz3d&sz=w1000",
+        "safety_guardrails": {
+            "pregnancy_safe": "consult_doctor",
+            "breastfeeding_safe": "consult_doctor",
+            "anticoagulant_warning": false,
+            "hypoglycemic_warning": false,
+            "antibiotic_interval": true,
+            "kidney_caution": false,
+            "allergens": [
+                "牛奶"
+            ]
+        },
+        "precautions": [
+            "請依照建議攝取量食用",
+            "罹病者或正在接受醫療者請諮詢醫師"
+        ],
+        "recommended_detail": {
+            "target_audiences": [
+                "運動族",
+                "久坐熬夜族"
+            ],
+            "age_range": {
+                "min": 12,
+                "max": 999
+            }
+        },
+        "consumption_timing": [
+            "空腹"
+        ],
+        "dosage_form": "膠囊",
+        "metadata": {
+            "source_type": "product_material",
+            "updated_at": "2026-10-10T22:22:00Z"
+        }
+    },
+    {
+        "_id": "vitabox_006",
+        "brand": "VITABOX",
+        "name": "【免疫專科】日本 L-137® 專利植物乳酸菌",
+        "category": "益生菌",
+        "description": "取得國家健字號雙功效認證，輔助調節免疫機能與輔助調節過敏體質。",
+        "ingredients": [
+            "日本 L-137® 專利熱封型植物乳酸菌",
+            "β-聚葡萄糖"
+        ],
+        "usage": "搭配溫開水食用",
+        "recommended_time": "每日1顆",
+        "recommended": "3歲以上全族群",
+        "image_url": "https://drive.google.com/thumbnail?id=1O_tnG7CY_RXqX7wvNWOje5gQovOJ6J_E&sz=w1000",
+        "safety_guardrails": {
+            "pregnancy_safe": "consult_doctor",
+            "breastfeeding_safe": "consult_doctor",
+            "anticoagulant_warning": false,
+            "hypoglycemic_warning": false,
+            "antibiotic_interval": true,
+            "kidney_caution": false,
+            "allergens": [
+                "牛奶"
+            ]
+        },
+        "precautions": [
+            "請徵詢醫師、藥師或營養師有關食用本品之意見",
+            "均衡飲食及適當運動為身體健康之基礎"
+        ],
+        "recommended_detail": {
+            "target_audiences": [],
+            "age_range": {
+                "min": 3,
+                "max": 999
+            }
+        },
+        "consumption_timing": [
+            "空腹"
+        ],
+        "dosage_form": "膠囊",
+        "metadata": {
+            "source_type": "product_material",
+            "updated_at": "2026-10-10T22:22:00Z"
+        }
+    },
+    {
+        "_id": "vitabox_007",
+        "brand": "VITABOX",
+        "name": "【兒童順暢專科】LP28 專利複合 75 億益生菌粉（莓果風味）",
+        "category": "兒童益生菌",
+        "description": "專為兒童打造的 75 億益生菌配方，微甜莓果風味，守護幼兒消化道健康。",
+        "ingredients": [
+            "LP28 專利益生菌",
+            "複合兒童益生菌",
+            "接骨木莓萃取物",
+            "果寡糖"
+        ],
+        "usage": "可直接食用或加入溫牛奶/溫水中（低於40℃）",
+        "recommended_time": "每日1包",
+        "recommended": "1歲至12歲兒童",
+        "image_url": "https://drive.google.com/thumbnail?id=12xkloFeqRdWCQ5nQglEtDljofHTZOulA&sz=w1000",
+        "safety_guardrails": {
+            "pregnancy_safe": "consult_doctor",
+            "breastfeeding_safe": "consult_doctor",
+            "anticoagulant_warning": false,
+            "hypoglycemic_warning": false,
+            "antibiotic_interval": true,
+            "kidney_caution": false,
+            "allergens": [
+                "牛奶"
+            ]
+        },
+        "precautions": [
+            "請放置於幼兒無法自行取得之處",
+            "本產品含有奶製品成分"
+        ],
+        "recommended_detail": {
+            "target_audiences": [
+                "兒童"
+            ],
+            "age_range": {
+                "min": 1,
+                "max": 12
+            }
+        },
+        "consumption_timing": [
+            "空腹"
+        ],
+        "dosage_form": "粉包",
+        "metadata": {
+            "source_type": "product_material",
+            "updated_at": "2026-10-10T22:22:00Z"
+        }
+    },
+    {
+        "_id": "vitabox_008",
+        "brand": "VITABOX",
+        "name": "【消化專科】美國 19 種活性超級酵素+鳳梨酵素",
+        "category": "消化酵素",
+        "description": "含有 19 種高活性分解酵素與鳳梨酵素，有效幫助蛋白質、澱粉與脂肪消化。",
+        "ingredients": [
+            "美國 n.zimes® 19 種活性超級酵素",
+            "專利高活性鳳梨酵素"
+        ],
+        "usage": "搭配溫開水食用",
+        "recommended_time": "飯後或大餐後，每日1-2顆",
+        "recommended": "6歲以上（經常應酬、消化負擔重者）",
+        "image_url": "https://drive.google.com/thumbnail?id=1r6kfsBUE_11DgZLp1vyNaHycS6EiPmQf&sz=w1000",
+        "safety_guardrails": {
+            "pregnancy_safe": "consult_doctor",
+            "breastfeeding_safe": "consult_doctor",
+            "anticoagulant_warning": false,
+            "hypoglycemic_warning": false,
+            "antibiotic_interval": false,
+            "kidney_caution": false,
+            "allergens": []
+        },
+        "precautions": [
+            "空腹消化道敏感者請於飯後食用",
+            "置於陰涼乾爽處"
+        ],
+        "recommended_detail": {
+            "target_audiences": [
+                "久坐熬夜族",
+                "需滋補強身者"
+            ],
+            "age_range": {
+                "min": 6,
+                "max": 999
+            }
+        },
+        "consumption_timing": [
+            "飯後"
+        ],
+        "dosage_form": "膠囊",
+        "metadata": {
+            "source_type": "product_material",
+            "updated_at": "2026-10-10T22:22:00Z"
+        }
+    },
+    {
+        "_id": "vitabox_009",
+        "brand": "VITABOX",
+        "name": "【純淨專科】挪威 85% Omega-3 rTG 高濃度魚油 (EPA+DHA)",
+        "category": "高濃度魚油",
+        "description": "挪威小魚萃取 85% 高濃度 Omega-3，專利 rTG 型態吸收率高，無腥味好吞服。",
+        "ingredients": [
+            "挪威 rTG 高濃度魚油（含有 Omega-3 85%、EPA、DHA）",
+            "維生素E（抗氧化劑）"
+        ],
+        "usage": "搭配溫開水食用",
+        "recommended_time": "隨餐或飯後，每日2顆",
+        "recommended": "3歲以上全族群",
+        "image_url": "https://drive.google.com/thumbnail?id=1LVbCrEaITU2LPRDOAVS9173DQNDVHDy_&sz=w1000",
+        "safety_guardrails": {
+            "pregnancy_safe": "consult_doctor",
+            "breastfeeding_safe": "consult_doctor",
+            "anticoagulant_warning": true,
+            "hypoglycemic_warning": false,
+            "antibiotic_interval": false,
+            "kidney_caution": false,
+            "allergens": [
+                "魚類"
+            ]
+        },
+        "precautions": [
+            "凝血功能不全者、近期手術者或正在服用抗凝血劑者，食用前請先徵詢醫師意見",
+            "本產品含有魚類及其製品"
+        ],
+        "recommended_detail": {
+            "target_audiences": [],
+            "age_range": {
+                "min": 3,
+                "max": 999
+            }
+        },
+        "consumption_timing": [
+            "飯後"
+        ],
+        "dosage_form": "膠囊",
+        "metadata": {
+            "source_type": "product_material",
+            "updated_at": "2026-10-10T22:22:00Z"
+        }
+    },
+    {
+        "_id": "vitabox_010",
+        "brand": "VITABOX",
+        "name": "【素食專科】挪威 73% Omega-3 高濃度新鮮藻油 (DHA+EPA)",
+        "category": "植物藻油",
+        "description": "純植物性高濃度新鮮藻油，提供素食者與孕婦純淨、無重金屬風險的平衡 Omega-3。",
+        "ingredients": [
+            "挪威微藻萃取物（含 Omega-3 73%、DHA、EPA）"
+        ],
+        "usage": "搭配溫開水食用",
+        "recommended_time": "飯後，每日1-2顆",
+        "recommended": "3歲以上（全素者、孕哺婦、長輩）",
+        "image_url": "https://drive.google.com/thumbnail?id=181mJFjNh_FuBibkWE4_6OgnLA2OsuGYl&sz=w1000",
+        "safety_guardrails": {
+            "pregnancy_safe": "consult_doctor",
+            "breastfeeding_safe": "consult_doctor",
+            "anticoagulant_warning": false,
+            "hypoglycemic_warning": false,
+            "antibiotic_interval": false,
+            "kidney_caution": false,
+            "allergens": []
+        },
+        "precautions": [
+            "請置於陰涼乾燥處保存，避免受潮",
+            "特殊疾病者請諮詢醫師"
+        ],
+        "recommended_detail": {
+            "target_audiences": [
+                "素食族",
+                "孕產族群",
+                "中高齡族群"
+            ],
+            "age_range": {
+                "min": 3,
+                "max": 999
+            }
+        },
+        "consumption_timing": [
+            "飯後"
+        ],
+        "dosage_form": "膠囊",
+        "metadata": {
+            "source_type": "product_material",
+            "updated_at": "2026-10-10T22:22:00Z"
+        }
+    },
+    {
+        "_id": "vitabox_011",
+        "brand": "VITABOX",
+        "name": "【關鍵專科】美國專利 UC-II®+高效葡萄糖胺+C3 超級薑黃素",
+        "category": "關節保健",
+        "description": "強效三合一關鍵保健，含足量 45mg UC-II® 非變性二型膠原蛋白，維持強健靈活力。",
+        "ingredients": [
+            "美國專利 UC-II® 非變性二型膠原蛋白",
+            "植物性葡萄糖胺",
+            "C3 超級薑黃素",
+            "流行鏈球菌發酵物（含透明質酸鈉）"
+        ],
+        "usage": "搭配溫開水食用",
+        "recommended_time": "空腹或飯後，每日1-2顆",
+        "recommended": "12歲以上（登山運動族、久坐族、銀髮族）",
+        "image_url": "https://drive.google.com/thumbnail?id=1Be5WbzN_ZED92kqu3iRfsDeG0cw5zL5S&sz=w1000",
+        "safety_guardrails": {
+            "pregnancy_safe": "consult_doctor",
+            "breastfeeding_safe": "consult_doctor",
+            "anticoagulant_warning": true,
+            "hypoglycemic_warning": false,
+            "antibiotic_interval": false,
+            "kidney_caution": false,
+            "allergens": [
+                "甲殼類"
+            ]
+        },
+        "precautions": [
+            "孕婦、哺乳期或特殊疾病患者請洽詢醫療專業人員",
+            "建議與藥物間隔1-2小時"
+        ],
+        "recommended_detail": {
+            "target_audiences": [
+                "運動族",
+                "久坐熬夜族",
+                "中高齡族群"
+            ],
+            "age_range": {
+                "min": 12,
+                "max": 999
+            }
+        },
+        "consumption_timing": [
+            "飯後",
+            "空腹"
+        ],
+        "dosage_form": "膠囊",
+        "metadata": {
+            "source_type": "product_material",
+            "updated_at": "2026-10-10T22:22:00Z"
+        }
+    },
+    {
+        "_id": "vitabox_012",
+        "brand": "VITABOX",
+        "name": "【入睡專科】日本專利 GABA+97% 高濃度芝麻素+海洋鎂",
+        "category": "睡眠保健",
+        "description": "助眠黃金三角配方，幫助放鬆身心、調節生理時鐘，享受一夜深層好眠。",
+        "ingredients": [
+            "日本專利 PharmaGABA®",
+            "97% 高純度芝麻素",
+            "法國海洋鎂",
+            "L-色胺酸"
+        ],
+        "usage": "搭配溫開水食用",
+        "recommended_time": "睡前 30 至 60 分鐘，每日2顆",
+        "recommended": "18歲以上（上班族、時差族、中高齡熟齡族）",
+        "image_url": "https://drive.google.com/thumbnail?id=1cqIWjESD8sMFv23DNvfBOPkkgNYT4MV4&sz=w1000",
+        "safety_guardrails": {
+            "pregnancy_safe": "consult_doctor",
+            "breastfeeding_safe": "consult_doctor",
+            "anticoagulant_warning": false,
+            "hypoglycemic_warning": false,
+            "antibiotic_interval": false,
+            "kidney_caution": false,
+            "allergens": [
+                "芝麻"
+            ]
+        },
+        "precautions": [
+            "每日不得超過建議用量",
+            "請避免同時飲酒或與鎮靜降壓藥物同服",
+            "本產品含有芝麻製品"
+        ],
+        "recommended_detail": {
+            "target_audiences": [
+                "上班族",
+                "久坐熬夜族",
+                "中高齡族群"
+            ],
+            "age_range": {
+                "min": 18,
+                "max": 999
+            }
+        },
+        "consumption_timing": [
+            "睡前"
+        ],
+        "dosage_form": "膠囊",
+        "metadata": {
+            "source_type": "product_material",
+            "updated_at": "2026-10-10T22:22:00Z"
+        }
+    },
+    {
+        "_id": "vitabox_013",
+        "brand": "VITABOX",
+        "name": "【光采專科】日本專利雙效膠原蛋白粉+玄米神經醯胺+西印度櫻桃 C",
+        "category": "膠原蛋白",
+        "description": "小分子雙效 PO·OG 膠原蛋白肽，添加玄米神經醯胺與維生素 C，打造豐潤水光感。",
+        "ingredients": [
+            "日本專利雙效膠原蛋白胜肽",
+            "日本專利玄米萃取物（含神經醯胺）",
+            "法國西印度櫻桃萃取物（含維生素 C）",
+            "玻尿酸（透明質酸鈉）"
+        ],
+        "usage": "可直接食用或沖泡於溫水、飲料中",
+        "recommended_time": "早起空腹或睡前，每日1包",
+        "recommended": "12歲以上（愛美族群、熟齡保養、乾燥族）",
+        "image_url": "https://drive.google.com/thumbnail?id=1yQBawTPe-XLtcsFvptnE7MtjPEouslaP&sz=w1000",
+        "safety_guardrails": {
+            "pregnancy_safe": "consult_doctor",
+            "breastfeeding_safe": "consult_doctor",
+            "anticoagulant_warning": false,
+            "hypoglycemic_warning": false,
+            "antibiotic_interval": false,
+            "kidney_caution": false,
+            "allergens": [
+                "魚類"
+            ]
+        },
+        "precautions": [
+            "本產品含有魚類製品，過敏者不宜食用",
+            "孕婦或特殊體質者食用前請先諮詢醫師"
+        ],
+        "recommended_detail": {
+            "target_audiences": [
+                "美妍保養者",
+                "中高齡族群"
+            ],
+            "age_range": {
+                "min": 12,
+                "max": 999
+            }
+        },
+        "consumption_timing": [
+            "空腹",
+            "睡前"
+        ],
+        "dosage_form": "粉包",
+        "metadata": {
+            "source_type": "product_material",
+            "updated_at": "2026-10-10T22:22:00Z"
+        }
+    },
+    {
+        "_id": "vitabox_014",
+        "brand": "VITABOX",
+        "name": "【養護專科】美國專利 95% C3 超級薑黃素+牛樟芝子實體",
+        "category": "薑黃牛樟芝",
+        "description": "高濃度 95% 薑黃素複合牛樟芝，針對高壓應酬、夜貓加班族提供強效體力護航。",
+        "ingredients": [
+            "美國專利 95% C3 超級薑黃素",
+            "牛樟芝子實體萃取物",
+            "黑胡椒萃取物（胡椒鹼）"
+        ],
+        "usage": "搭配溫開水食用",
+        "recommended_time": "晚餐後或應酬前，每日1-2顆",
+        "recommended": "18歲以上（常應酬者、加班夜貓族、體力差者）",
+        "image_url": "https://drive.google.com/thumbnail?id=12iGl_5prvgebNdWixMotw4ed1CoLJgBF&sz=w1000",
+        "safety_guardrails": {
+            "pregnancy_safe": "avoid",
+            "breastfeeding_safe": "avoid",
+            "anticoagulant_warning": true,
+            "hypoglycemic_warning": false,
+            "antibiotic_interval": false,
+            "kidney_caution": true,
+            "allergens": []
+        },
+        "precautions": [
+            "孕婦、哺乳婦女及15歲以下兒童不宜食用",
+            "正在服用抗凝血藥物者請諮詢醫師"
+        ],
+        "recommended_detail": {
+            "target_audiences": [
+                "久坐熬夜族",
+                "需滋補強身者"
+            ],
+            "age_range": {
+                "min": 18,
+                "max": 999
+            }
+        },
+        "consumption_timing": [
+            "飯後"
+        ],
+        "dosage_form": "膠囊",
+        "metadata": {
+            "source_type": "product_material",
+            "updated_at": "2026-10-10T22:22:00Z"
+        }
+    },
+    {
+        "_id": "vitabox_015",
+        "brand": "VITABOX",
+        "name": "【呵護專科】西班牙蔓越莓+D-甘露糖+超效益生菌",
+        "category": "私密保健",
+        "description": "高量 PACs 前花青素結合 D-甘露糖與私密專利益生菌，三重防護維持私密清爽健康。",
+        "ingredients": [
+            "西班牙濃縮蔓越莓萃取物",
+            "D-甘露糖",
+            "私密保健專利益生菌",
+            "西印度櫻桃維生素 C"
+        ],
+        "usage": "搭配溫開水食用",
+        "recommended_time": "每日1-2顆",
+        "recommended": "12歲以上女性",
+        "image_url": "https://drive.google.com/thumbnail?id=1qQ0TNUxcAa5_sobBEYfGeTa7FiuO0VvU&sz=w1000",
+        "safety_guardrails": {
+            "pregnancy_safe": "consult_doctor",
+            "breastfeeding_safe": "consult_doctor",
+            "anticoagulant_warning": false,
+            "hypoglycemic_warning": false,
+            "antibiotic_interval": true,
+            "kidney_caution": false,
+            "allergens": []
+        },
+        "precautions": [
+            "請多補充水分以利新陳代謝",
+            "避免放置於高溫潮濕處"
+        ],
+        "recommended_detail": {
+            "target_audiences": [
+                "女性"
+            ],
+            "age_range": {
+                "min": 12,
+                "max": 999
+            }
+        },
+        "consumption_timing": [
+            "空腹"
+        ],
+        "dosage_form": "膠囊",
+        "metadata": {
+            "source_type": "product_material",
+            "updated_at": "2026-10-10T22:22:00Z"
+        }
+    },
+    {
+        "_id": "vitabox_016",
+        "brand": "VITABOX",
+        "name": "【享受專科】美國高效白腎豆+非洲芒果籽+馬鈴薯萃取物",
+        "category": "體態管理",
+        "description": "大餐救星，複合白腎豆、非洲芒果籽與馬鈴薯萃取物，阻截澱粉囤積，促進代謝。",
+        "ingredients": [
+            "美國專利 Phase 2® 白腎豆萃取物",
+            "非洲芒果籽萃取物",
+            "馬鈴薯萃取物",
+            "吡啶甲酸鉻"
+        ],
+        "usage": "搭配溫開水食用",
+        "recommended_time": "大餐或高澱粉餐前 30 分鐘，每日1-2顆",
+        "recommended": "15歲以上（甜食澱粉控、欲促進代謝者）",
+        "image_url": "https://drive.google.com/thumbnail?id=1rpB_5A3KNAVPbtzQu3vUwQYbUUHE1mHC&sz=w1000",
+        "safety_guardrails": {
+            "pregnancy_safe": "avoid",
+            "breastfeeding_safe": "avoid",
+            "anticoagulant_warning": false,
+            "hypoglycemic_warning": true,
+            "antibiotic_interval": false,
+            "kidney_caution": false,
+            "allergens": []
+        },
+        "precautions": [
+            "懷孕、哺乳期間婦女不宜食用",
+            "請配合均衡飲食與適當運動"
+        ],
+        "recommended_detail": {
+            "target_audiences": [
+                "外食族",
+                "需滋補強身者"
+            ],
+            "age_range": {
+                "min": 15,
+                "max": 999
+            }
+        },
+        "consumption_timing": [
+            "空腹"
+        ],
+        "dosage_form": "膠囊",
+        "metadata": {
+            "source_type": "product_material",
+            "updated_at": "2026-10-10T22:22:00Z"
+        }
+    },
+    {
+        "_id": "vitabox_017",
+        "brand": "VITABOX",
+        "name": "【挺固專科】愛爾蘭高比例海藻鈣+海洋鎂+鷹嘴豆 K2",
+        "category": "補鈣保健",
+        "description": "天然海藻鈣與海洋鎂 2:1 黃金比例，添加鷹嘴豆維生素 K2 與 D2，導鈣入骨好吸收。",
+        "ingredients": [
+            "愛爾蘭 Aquamin F® 天然海藻鈣",
+            "法國海洋鎂",
+            "鷹嘴豆萃取維生素 K2",
+            "酵母維生素 D2"
+        ],
+        "usage": "搭配溫開水食用",
+        "recommended_time": "睡前或飯後，每日2-3顆",
+        "recommended": "6歲以上（發育期青少年、孕婦、銀髮族）",
+        "image_url": "https://drive.google.com/thumbnail?id=1n4l9PciWpF9qS84ff7THcylTGBOmZopr&sz=w1000",
+        "safety_guardrails": {
+            "pregnancy_safe": "consult_doctor",
+            "breastfeeding_safe": "consult_doctor",
+            "anticoagulant_warning": false,
+            "hypoglycemic_warning": false,
+            "antibiotic_interval": false,
+            "kidney_caution": false,
+            "allergens": []
+        },
+        "precautions": [
+            "請避免與高鐵保健品同時食用",
+            "請置於乾燥陰涼處"
+        ],
+        "recommended_detail": {
+            "target_audiences": [
+                "發育期青少年",
+                "孕產族群",
+                "中高齡族群"
+            ],
+            "age_range": {
+                "min": 6,
+                "max": 999
+            }
+        },
+        "consumption_timing": [
+            "飯後",
+            "睡前"
+        ],
+        "dosage_form": "膠囊",
+        "metadata": {
+            "source_type": "product_material",
+            "updated_at": "2026-10-10T22:22:00Z"
+        }
+    },
+    {
+        "_id": "vitabox_018",
+        "brand": "VITABOX",
+        "name": "【威猛專科】歐洲天然酵母維生素 B 群+ 2000% 頂級黑瑪卡+鋅酵母",
+        "category": "瑪卡B群",
+        "description": "專為男性調配，高濃度黑瑪卡結合天然酵母 B 群與有機鋅，全天候精力充沛。",
+        "ingredients": [
+            "2000% 濃縮頂級黑瑪卡",
+            "歐洲天然酵母 B 群",
+            "天然酵母鋅"
+        ],
+        "usage": "搭配溫開水食用",
+        "recommended_time": "早餐或午餐飯後，每日2顆",
+        "recommended": "18歲以上男性（工作繁重者、運動族）",
+        "image_url": "https://drive.google.com/thumbnail?id=1RYoynfiydYBaEFJqcCGNvgSsUAMDcxRP&sz=w1000",
+        "safety_guardrails": {
+            "pregnancy_safe": "consult_doctor",
+            "breastfeeding_safe": "consult_doctor",
+            "anticoagulant_warning": false,
+            "hypoglycemic_warning": false,
+            "antibiotic_interval": false,
+            "kidney_caution": false,
+            "allergens": []
+        },
+        "precautions": [
+            "晚間食用可能影響入睡，建議於白天食用",
+            "特殊疾病者請先諮詢醫師"
+        ],
+        "recommended_detail": {
+            "target_audiences": [
+                "男性",
+                "久坐熬夜族",
+                "運動族"
+            ],
+            "age_range": {
+                "min": 18,
+                "max": 999
+            }
+        },
+        "consumption_timing": [
+            "飯後"
+        ],
+        "dosage_form": "膠囊",
+        "metadata": {
+            "source_type": "product_material",
+            "updated_at": "2026-10-10T22:22:00Z"
+        }
+    },
+    {
+        "_id": "vitabox_019",
+        "brand": "VITABOX",
+        "name": "【美妍專科】歐洲天然酵母維生素 B 群+Q10+甘胺酸亞鐵",
+        "category": "女性B群補鐵",
+        "description": "專為女性設計的元氣配方，天然酵母 B 群複合溫和甘胺酸亞鐵與 Q10，維持紅潤氣色。",
+        "ingredients": [
+            "歐洲天然酵母維生素 B 群",
+            "甘胺酸亞鐵",
+            "輔酵素 Q10",
+            "西印度櫻桃維生素 C"
+        ],
+        "usage": "搭配溫開水食用",
+        "recommended_time": "早餐飯後，每日1-2顆",
+        "recommended": "12歲以上女性",
+        "image_url": "https://drive.google.com/thumbnail?id=1g1cqKO9-hXwkiEMIGEASnyFWJ-M0o4BR&sz=w1000",
+        "safety_guardrails": {
+            "pregnancy_safe": "avoid",
+            "breastfeeding_safe": "avoid",
+            "anticoagulant_warning": true,
+            "hypoglycemic_warning": false,
+            "antibiotic_interval": false,
+            "kidney_caution": false,
+            "allergens": []
+        },
+        "precautions": [
+            "15歲以下小孩、懷孕或哺乳期間婦女及服用抗凝血藥品者不宜食用 Q10",
+            "請置於乾燥陰涼處"
+        ],
+        "recommended_detail": {
+            "target_audiences": [
+                "女性"
+            ],
+            "age_range": {
+                "min": 12,
+                "max": 999
+            }
+        },
+        "consumption_timing": [
+            "飯後"
+        ],
+        "dosage_form": "膠囊",
+        "metadata": {
+            "source_type": "product_material",
+            "updated_at": "2026-10-10T22:22:00Z"
+        }
+    },
+    {
+        "_id": "vitabox_020",
+        "brand": "VITABOX",
+        "name": "【精進專科】歐洲天然鋅酵母+硒酵母+西印度櫻桃 C",
+        "category": "微量元素鋅硒",
+        "description": "高吸收率天然有機鋅與硒酵母，輔以天然維生素 C，維持生殖機能與調整體質。",
+        "ingredients": [
+            "歐洲天然鋅酵母",
+            "歐洲天然硒酵母",
+            "西印度櫻桃萃取維生素 C"
+        ],
+        "usage": "搭配溫開水食用",
+        "recommended_time": "飯後，每日1顆",
+        "recommended": "12歲以上全族群",
+        "image_url": "https://drive.google.com/thumbnail?id=12d22ZAt5vdn82c-a1kpaPVAE9RWZku_C&sz=w1000",
+        "safety_guardrails": {
+            "pregnancy_safe": "consult_doctor",
+            "breastfeeding_safe": "consult_doctor",
+            "anticoagulant_warning": false,
+            "hypoglycemic_warning": false,
+            "antibiotic_interval": false,
+            "kidney_caution": false,
+            "allergens": []
+        },
+        "precautions": [
+            "請依建議用量食用，勿過量補充",
+            "置於陰涼避光處"
+        ],
+        "recommended_detail": {
+            "target_audiences": [],
+            "age_range": {
+                "min": 12,
+                "max": 999
+            }
+        },
+        "consumption_timing": [
+            "飯後"
+        ],
+        "dosage_form": "膠囊",
+        "metadata": {
+            "source_type": "product_material",
+            "updated_at": "2026-10-10T22:22:00Z"
+        }
+    },
+    {
+        "_id": "vitabox_021",
+        "brand": "VITABOX",
+        "name": "【全能專科】蔬果萃取酵母綜合維生素礦物質",
+        "category": "綜合維他命",
+        "description": "100% 來自蔬果與天然酵母，提供全方位均衡維生素與微量元素，補足每日營養缺口。",
+        "ingredients": [
+            "天然酵母綜合維生素（A、B群、C、D、E、K）",
+            "綜合蔬果萃取物",
+            "天然礦物質酵母（鐵、鋅、鎂、銅、錳）"
+        ],
+        "usage": "搭配溫開水食用",
+        "recommended_time": "隨餐或飯後，每日2顆",
+        "recommended": "6歲以上全族群",
+        "image_url": "https://drive.google.com/thumbnail?id=1FHazZrvYq_WTvO421jii0WiKN7xvAkXa&sz=w1000",
+        "safety_guardrails": {
+            "pregnancy_safe": "consult_doctor",
+            "breastfeeding_safe": "consult_doctor",
+            "anticoagulant_warning": false,
+            "hypoglycemic_warning": false,
+            "antibiotic_interval": false,
+            "kidney_caution": false,
+            "allergens": []
+        },
+        "precautions": [
+            "請放置於陰涼乾燥處，避免高溫受潮",
+            "有特殊疾病請徵詢專業醫療人員"
+        ],
+        "recommended_detail": {
+            "target_audiences": [],
+            "age_range": {
+                "min": 6,
+                "max": 999
+            }
+        },
+        "consumption_timing": [
+            "飯後"
+        ],
+        "dosage_form": "膠囊",
+        "metadata": {
+            "source_type": "product_material",
+            "updated_at": "2026-10-10T22:22:00Z"
+        }
+    },
+    {
+        "_id": "vitabox_022",
+        "brand": "VITABOX",
+        "name": "【抗氧專科】法國西印度櫻桃萃取維生素 C",
+        "category": "維生素C",
+        "description": "100% 天然西印度櫻桃萃取，無化學合成抗壞血酸，具優異抗氧化作用，促進膠原蛋白形成。",
+        "ingredients": [
+            "法國西印度櫻桃萃取物（含天然維生素 C）"
+        ],
+        "usage": "搭配溫開水食用",
+        "recommended_time": "飯後，每日1-2顆",
+        "recommended": "3歲以上全族群",
+        "image_url": "https://drive.google.com/thumbnail?id=1C3Li394bPKtGS7Le6CC07DTVQLSgwMDc&sz=w1000",
+        "safety_guardrails": {
+            "pregnancy_safe": "consult_doctor",
+            "breastfeeding_safe": "consult_doctor",
+            "anticoagulant_warning": false,
+            "hypoglycemic_warning": false,
+            "antibiotic_interval": false,
+            "kidney_caution": false,
+            "allergens": []
+        },
+        "precautions": [
+            "請放置於乾燥陰涼處，開封後請儘速食用",
+            "請勿超過每日建議攝取量"
+        ],
+        "recommended_detail": {
+            "target_audiences": [],
+            "age_range": {
+                "min": 3,
+                "max": 999
+            }
+        },
+        "consumption_timing": [
+            "飯後"
+        ],
+        "dosage_form": "膠囊",
+        "metadata": {
+            "source_type": "product_material",
+            "updated_at": "2026-10-10T22:22:00Z"
+        }
+    },
+    {
+        "_id": "vitabox_023",
+        "brand": "VITABOX",
+        "name": "【陽光專科】歐洲天然酵母非活性維生素 D2",
+        "category": "維生素D",
+        "description": "純植物性天然酵母維生素 D2，安全無負擔，增進鈣質吸收，維持骨骼健康。",
+        "ingredients": [
+            "歐洲天然酵母萃取物（含維生素 D2）"
+        ],
+        "usage": "搭配溫開水食用",
+        "recommended_time": "飯後，每日1顆",
+        "recommended": "3歲以上（少曬太陽者、銀髮族、素食者）",
+        "image_url": "https://drive.google.com/thumbnail?id=1_JhXS94-ATVcJJUilOag_sHGTsLwOShR&sz=w1000",
+        "safety_guardrails": {
+            "pregnancy_safe": "consult_doctor",
+            "breastfeeding_safe": "consult_doctor",
+            "anticoagulant_warning": false,
+            "hypoglycemic_warning": false,
+            "antibiotic_interval": false,
+            "kidney_caution": false,
+            "allergens": []
+        },
+        "precautions": [
+            "高血鈣症患者食用前請諮詢醫師",
+            "請置於陰涼避光處"
+        ],
+        "recommended_detail": {
+            "target_audiences": [
+                "久坐熬夜族",
+                "中高齡族群",
+                "素食族"
+            ],
+            "age_range": {
+                "min": 3,
+                "max": 999
+            }
+        },
+        "consumption_timing": [
+            "飯後"
+        ],
+        "dosage_form": "膠囊",
+        "metadata": {
+            "source_type": "product_material",
+            "updated_at": "2026-10-10T22:22:00Z"
+        }
+    },
+    {
+        "_id": "vitabox_024",
+        "brand": "VITABOX",
+        "name": "【孕婦專科】愛爾蘭高比例海藻鈣+海洋鎂+酵母維生素 D2",
+        "category": "孕婦海藻鈣",
+        "description": "專為懷孕與哺乳期婦女設計的溫和鈣鎂配方，添加天然 D2，守護媽媽與寶寶骨骼健康。",
+        "ingredients": [
+            "愛爾蘭 Aquamin F® 天然海藻鈣",
+            "法國海洋鎂",
+            "酵母維生素 D2"
+        ],
+        "usage": "搭配溫開水食用",
+        "recommended_time": "睡前或飯後，每日2顆",
+        "recommended": "備孕、懷孕及授乳期女性",
+        "image_url": "https://drive.google.com/thumbnail?id=1i6_fW7CRWqY0hm6l7VGAGDlLH0HTDXlc&sz=w1000",
+        "safety_guardrails": {
+            "pregnancy_safe": "safe",
+            "breastfeeding_safe": "safe",
+            "anticoagulant_warning": false,
+            "hypoglycemic_warning": false,
+            "antibiotic_interval": false,
+            "kidney_caution": false,
+            "allergens": []
+        },
+        "precautions": [
+            "請與鐵劑補充品間隔 2 小時以上食用",
+            "請保存於陰涼乾爽處"
+        ],
+        "recommended_detail": {
+            "target_audiences": [
+                "孕產族群"
+            ],
+            "age_range": {}
+        },
+        "consumption_timing": [
+            "飯後",
+            "睡前"
+        ],
+        "dosage_form": "膠囊",
+        "metadata": {
+            "source_type": "product_material",
+            "updated_at": "2026-10-10T22:22:00Z"
+        }
+    },
+    {
+        "_id": "vitabox_025",
+        "brand": "VITABOX",
+        "name": "【孕婦專科】義大利第四代活性葉酸+甘胺酸亞鐵+天然蕎麥 B12",
+        "category": "孕婦葉酸鐵",
+        "description": "高活性 Quatrefolic® 葉酸，無需轉換直接吸收，複合溫和亞鐵與 B12，懷孕備孕首選。",
+        "ingredients": [
+            "義大利第四代 Quatrefolic® 活性葉酸",
+            "甘胺酸亞鐵",
+            "天然蕎麥維生素 B12",
+            "西印度櫻桃維生素 C"
+        ],
+        "usage": "搭配溫開水食用",
+        "recommended_time": "備孕期及懷孕全期，每日1顆",
+        "recommended": "備孕、懷孕及授乳期女性",
+        "image_url": "https://drive.google.com/thumbnail?id=10fOinvg_DY5GH6qiFxGyv6jBek84w2WQ&sz=w1000",
+        "safety_guardrails": {
+            "pregnancy_safe": "safe",
+            "breastfeeding_safe": "safe",
+            "anticoagulant_warning": false,
+            "hypoglycemic_warning": false,
+            "antibiotic_interval": false,
+            "kidney_caution": false,
+            "allergens": []
+        },
+        "precautions": [
+            "請依照醫師或營養師建議用量食用",
+            "請置於乾燥陰涼處"
+        ],
+        "recommended_detail": {
+            "target_audiences": [
+                "孕產族群"
+            ],
+            "age_range": {}
+        },
+        "consumption_timing": [
+            "飯後"
+        ],
+        "dosage_form": "膠囊",
+        "metadata": {
+            "source_type": "product_material",
+            "updated_at": "2026-10-10T22:22:00Z"
+        }
+    },
+    {
+        "_id": "vitabox_026",
+        "brand": "VITABOX",
+        "name": "【孕哺專科】97% 非基改大豆卵磷脂+初乳蛋白+ β-聚葡萄糖",
+        "category": "孕哺卵磷脂",
+        "description": "高純度 97% 大豆卵磷脂複合初乳蛋白，幫助哺乳期暢通不卡關，給予寶寶優質母乳營養。",
+        "ingredients": [
+            "97% 高純度非基改大豆卵磷脂",
+            "牛初乳蛋白",
+            "β-聚葡萄糖"
+        ],
+        "usage": "可直接食用或加入溫牛奶、燕麥奶中",
+        "recommended_time": "懷孕後期與授乳期，每日1-2包",
+        "recommended": "懷孕後期與授乳期女性",
+        "image_url": "https://drive.google.com/thumbnail?id=19M8H7mbesaz5QEDS4qSkQv9R8NsRo31w&sz=w1000",
+        "safety_guardrails": {
+            "pregnancy_safe": "safe",
+            "breastfeeding_safe": "safe",
+            "anticoagulant_warning": false,
+            "hypoglycemic_warning": false,
+            "antibiotic_interval": false,
+            "kidney_caution": false,
+            "allergens": [
+                "大豆",
+                "牛奶"
+            ]
+        },
+        "precautions": [
+            "本產品含有大豆及牛奶製品",
+            "請放置於陰涼乾爽處"
+        ],
+        "recommended_detail": {
+            "target_audiences": [
+                "孕產族群"
+            ],
+            "age_range": {}
+        },
+        "consumption_timing": [
+            "隨時"
+        ],
+        "dosage_form": "膠囊",
+        "metadata": {
+            "source_type": "product_material",
+            "updated_at": "2026-10-10T22:22:00Z"
+        }
+    },
+    {
+        "_id": "vitabox_027",
+        "brand": "VITABOX",
+        "name": "【極致專科】日本專利玻尿酸+神經醯胺潤澤膠囊",
+        "category": "口服玻尿酸",
+        "description": "高純度 95% 口服玻尿酸複合玄米神經醯胺，由內而外極致鎖水，展現豐潤澎彈感。",
+        "ingredients": [
+            "流行鏈球菌發酵物（含 95% 透明質酸鈉/玻尿酸）",
+            "日本專利玄米萃取物（含神經醯胺）",
+            "西印度櫻桃萃取物"
+        ],
+        "usage": "搭配溫開水食用",
+        "recommended_time": "飯後或睡前，每日1顆",
+        "recommended": "18歲以上（欲維持潤澤豐潤者、常待冷氣房者）",
+        "image_url": "https://drive.google.com/thumbnail?id=1sfpDGKwdiWeIk83kGf2lhmWPKewuTH6t&sz=w1000",
+        "safety_guardrails": {
+            "pregnancy_safe": "consult_doctor",
+            "breastfeeding_safe": "consult_doctor",
+            "anticoagulant_warning": false,
+            "hypoglycemic_warning": false,
+            "antibiotic_interval": false,
+            "kidney_caution": false,
+            "allergens": []
+        },
+        "precautions": [
+            "孕婦或特殊疾病患者食用前請洽詢醫師",
+            "請置於陰涼避光處"
+        ],
+        "recommended_detail": {
+            "target_audiences": [
+                "需滋補強身者",
+                "久坐熬夜族"
+            ],
+            "age_range": {
+                "min": 18,
+                "max": 999
+            }
+        },
+        "consumption_timing": [
+            "飯後",
+            "睡前"
+        ],
+        "dosage_form": "膠囊",
+        "metadata": {
+            "source_type": "product_material",
+            "updated_at": "2026-10-10T22:22:00Z"
+        }
+    },
+    {
+        "_id": "vitabox_028",
+        "brand": "VITABOX",
+        "name": "【代謝專科】專利苦瓜胜肽+專利紅麴膠囊",
+        "category": "代謝保健",
+        "description": "定序苦瓜胜肽複合專利紅麴與有機鉻，雙效維持醣類與脂質正常代謝，穩健代謝體質。",
+        "ingredients": [
+            "專利定序苦瓜胜肽",
+            "專利紅麴萃取物（含 Monacolin K）",
+            "有機吡啶甲酸鉻",
+            "輔酵素 Q10"
+        ],
+        "usage": "搭配溫開水食用",
+        "recommended_time": "晚餐飯後，每日2顆",
+        "recommended": "18歲以上（欲促進代謝者、中高齡族群）",
+        "image_url": "https://drive.google.com/thumbnail?id=1MpNhv4p550zng2MgtvbSQsanP_-mkZKH&sz=w1000",
+        "safety_guardrails": {
+            "pregnancy_safe": "avoid",
+            "breastfeeding_safe": "avoid",
+            "anticoagulant_warning": true,
+            "hypoglycemic_warning": true,
+            "antibiotic_interval": false,
+            "kidney_caution": false,
+            "allergens": []
+        },
+        "precautions": [
+            "15歲以下小孩、懷孕或哺乳期間婦女及服用抗凝血藥品者不宜食用",
+            "正在服用降血脂藥物者請勿重複補充"
+        ],
+        "recommended_detail": {
+            "target_audiences": [
+                "需滋補強身者",
+                "中高齡族群"
+            ],
+            "age_range": {
+                "min": 18,
+                "max": 999
+            }
+        },
+        "consumption_timing": [
+            "飯後"
+        ],
+        "dosage_form": "膠囊",
+        "metadata": {
+            "source_type": "product_material",
+            "updated_at": "2026-10-10T22:22:00Z"
+        }
+    },
+    {
+        "_id": "vitabox_029",
+        "brand": "VITABOX",
+        "name": "【補氣專科】高純度黑蒜精華+天然維生素 B 群",
+        "category": "黑蒜B群",
+        "description": "熟成黑蒜發酵精華複合天然酵母 B 群與鋅，溫和不燥熱，補給體力與滋補強身。",
+        "ingredients": [
+            "熟成黑蒜萃取物（含蒜素、 SAC）",
+            "歐洲天然酵母維生素 B 群",
+            "酵母鋅"
+        ],
+        "usage": "搭配溫開水食用",
+        "recommended_time": "午餐前後，每日1-2顆",
+        "recommended": "12歲以上（熟齡族、體質虛弱者、外食族）",
+        "image_url": "https://drive.google.com/thumbnail?id=14EF99iqaNvltBjoIGSo5vhoek-yhLCCr&sz=w1000",
+        "safety_guardrails": {
+            "pregnancy_safe": "consult_doctor",
+            "breastfeeding_safe": "consult_doctor",
+            "anticoagulant_warning": false,
+            "hypoglycemic_warning": false,
+            "antibiotic_interval": false,
+            "kidney_caution": false,
+            "allergens": [
+                "大蒜"
+            ]
+        },
+        "precautions": [
+            "對大蒜過敏者請先徵詢醫師意見",
+            "請放置於乾燥陰涼處保存"
+        ],
+        "recommended_detail": {
+            "target_audiences": [
+                "中高齡族群",
+                "需滋補強身者",
+                "外食族"
+            ],
+            "age_range": {
+                "min": 12,
+                "max": 999
+            }
+        },
+        "consumption_timing": [
+            "飯後"
+        ],
+        "dosage_form": "膠囊",
+        "metadata": {
+            "source_type": "product_material",
+            "updated_at": "2026-10-10T22:22:00Z"
+        }
+    }
+]
