@@ -176,7 +176,7 @@ def get_remote_reply(url: str, msg: str, history: list) -> dict:
         "chat_history": history,
     }
     try:
-        resp = requests.post(url, json=payload, timeout=30)
+        resp = requests.post(url, json=payload, timeout=90)
     except requests.exceptions.Timeout as e:
         raise ChatError(
             "後端回應逾時，請稍後再試",
