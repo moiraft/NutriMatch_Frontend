@@ -1,4 +1,4 @@
-# NutriMatch｜營養選品與 RAG 衛教
+# NutriMatch｜保健食品 x LLM x RAG
 
 這是一個結合 **保健食品選品** 與 **AI 藥師問答** 的網站專題，以 Python + Streamlit 打造，並串接後端 RAG 與本地四大臨床資料庫（用藥安全、小兒退燒、特殊營養、商品目錄）。
 
