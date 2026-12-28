@@ -6,7 +6,7 @@ from nm_ui import cards
 
 def render_catalog_page(products, is_compact=False):
     st.markdown('<div class="eyebrow">NUTRITION APOTHECARY & CATALOG</div>', unsafe_allow_html=True)
-    st.title("🛒 營養選品目錄")
+    st.title("🛒 保健食品目錄")
     st.write("探索全系列保健與營養品。支援分類篩選、成分關鍵字查詢，並可切換至 AI 小助理分頁即時諮詢。")
 
     categories = ["全部分類"] + sorted({p["category"] for p in products if p.get("category")})
