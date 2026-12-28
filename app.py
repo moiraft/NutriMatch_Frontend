@@ -28,7 +28,7 @@ with logo:
 with nav:
     n1, n2, n3 = st.columns([1, 1, 1.1])
     n1.button(
-        "🛒 選品目錄",
+        "🛒 商品目錄",
         on_click=go,
         args=("catalog",),
         type="primary" if page in ("catalog", "detail") else "secondary",
