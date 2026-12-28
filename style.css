@@ -35,6 +35,7 @@ h4 { font-size: 1.3rem !important; }
 
 .wordmark { font: 38px Georgia, serif; letter-spacing: 1px; line-height: 1.15; }
 .wordmark span { display: block; font: 12px sans-serif; letter-spacing: 3px; margin-top: 8px; }
+.eyebrow { font-size: 13px; font-weight: 600; letter-spacing: 2.5px; color: #7a8b6e; margin: 4px 0 0; line-height: 1.2; }
 .eyebrow { font-size: 13px; font-weight: 600; letter-spacing: 2.5px; color: #7a8b6e; margin: 24px 0 12px; }
 .hero-copy { font-size: 19.5px; line-height: 1.9; color: #647166; margin: 16px 0 28px; }
 
