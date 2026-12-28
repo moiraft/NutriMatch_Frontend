@@ -118,7 +118,7 @@ def render_chat_page(products):
     apply_pending_clear_selection(products)
 
     st.markdown(
-        '<div class="eyebrow">AI PHARMACIST ASSISTANT & RAG</div>', unsafe_allow_html=True,
+        '<div class="eyebrow" style="margin-top: 4px; margin-bottom: 6px; >AI PHARMACIST ASSISTANT & RAG</div>', unsafe_allow_html=True,
     )
     header_l, header_r = st.columns([5, 1], vertical_alignment="center")
     with header_l:
