@@ -1,5 +1,6 @@
 import math
 import streamlit as st
+import streamlit.components.v1 as components
 
 from nm_core import (
     apply_pending_clear_selection,
@@ -9,13 +10,36 @@ from nm_core import (
     execute_query,
     go,
 )
-from nm_ui import picture, esc, scroll_page_to_top
+from nm_ui import esc, picture, scroll_page_to_top
+
+
+def _scroll_chat_box_to_bottom(nonce):
+    components.html(
+        f"""
+        <script>
+        (function() {{
+            const _nonce = {int(nonce)};
+            const doc = window.parent.document;
+            const boxes = doc.querySelectorAll('[data-testid="stVerticalBlockBorderWrapper"]');
+            for (const el of boxes) {{
+                const style = window.getComputedStyle(el);
+                const h = parseInt(style.maxHeight || style.height || "0", 10);
+                if (el.scrollHeight > el.clientHeight + 16 && h >= 500) {{
+                    el.scrollTop = el.scrollHeight;
+                }}
+            }}
+        }})();
+        </script>
+        """,
+        height=0,
+    )
 
 
 def _render_product_picker(products):
     picker_mode = st.session_state.get("chat_picker_mode")
     selected_set = {str(x) for x in st.session_state.get("chat_selected_ids", [])}
     rec_ids = [str(x) for x in st.session_state.get("chat_recommended_ids", [])]
+    reset_nonce = st.session_state.get("chat_picker_reset_nonce", 0)
 
     selectable_products = []
     expander_title = ""
@@ -53,7 +77,7 @@ def _render_product_picker(products):
         with col_prev:
             if st.button(
                 "◀",
-                key="chat_picker_prev",
+                key=f"chat_picker_prev_{reset_nonce}",
                 disabled=(page_idx == 0),
                 use_container_width=True,
             ):
@@ -63,7 +87,7 @@ def _render_product_picker(products):
         with col_next:
             if st.button(
                 "▶",
-                key="chat_picker_next",
+                key=f"chat_picker_next_{reset_nonce}",
                 disabled=(page_idx >= total_pages - 1),
                 use_container_width=True,
             ):
@@ -75,13 +99,12 @@ def _render_product_picker(products):
             current_items = selectable_products[start : start + per_page]
             cols = st.columns(per_page)
 
-            # 先保留其他頁已勾選的 ID，只更新目前這一頁的勾選狀態
             current_page_ids = {str(p.get("id", start + i)) for i, p in enumerate(current_items)}
             updated_selected = {pid for pid in selected_set if pid not in current_page_ids}
 
             for idx, p in enumerate(current_items):
                 pid = str(p.get("id", start + idx))
-                chk_key = f"chat_chk_{pid}"
+                chk_key = f"chat_chk_{reset_nonce}_{pid}"
                 if chk_key not in st.session_state:
                     st.session_state[chk_key] = pid in selected_set
 
@@ -99,7 +122,7 @@ def _render_product_picker(products):
                         updated_selected.add(pid)
                     st.button(
                         "查看詳情  ↗",
-                        key=f"chat_picker_detail_{pid}",
+                        key=f"chat_picker_detail_{reset_nonce}_{pid}",
                         use_container_width=True,
                         on_click=go,
                         args=("detail", pid),
@@ -127,16 +150,18 @@ def render_chat_page(products):
         st.caption("查詢醫學根據的營養知識、建議攝取量，提供保健食品問答、比較與個人化推薦")
     with header_r:
         if st.button("🗑️ 清空", key="chat_page_clear", use_container_width=True):
-            clear_chat()
+            clear_chat(products)
             st.rerun()
 
     if err := st.session_state.pop("chat_error", None):
         st.toast(err)
 
+    pending_prompt = st.session_state.get("_pending_chat_prompt")
+
     # 1. 固定高度對話歷史區域
     chat_box = st.container(height=560, border=True)
     with chat_box:
-        if not st.session_state.chat_messages:
+        if not st.session_state.chat_messages and not pending_prompt:
             with st.chat_message("assistant", avatar="🌿"):
                 st.write(
                     "嗨！我是 NutriMatch 智慧小助理 🥸 \n\n"
@@ -156,7 +181,10 @@ def render_chat_page(products):
                 if chunks:
                     with st.expander(f"🔍 臨床依據（命中 {len(chunks)} 筆切塊）", expanded=False):
                         for c_idx, c in enumerate(chunks):
-                            score_pct = int(float(c.get("score", 0.0)) * 100)
+                            try:
+                                score_pct = int(float(c.get("score", 0.0)) * 100)
+                            except (TypeError, ValueError):
+                                score_pct = 0
                             score_color = "#198754" if score_pct >= 85 else "#d97706"
                             st.markdown(
                                 f"<div style='background:#ffffff;border-left:3px solid {score_color};"
@@ -177,6 +205,25 @@ def render_chat_page(products):
                             f"參考來源 {source_index + 1}：{source.get('title') or url}",
                             url,
                         )
+
+        if pending_prompt:
+            pending_ids = st.session_state.get("_pending_attached_ids", [])
+            with st.chat_message("assistant", avatar="🌿"):
+                with st.spinner("正在檢索臨床依據與生成回覆..."):
+                    execute_query(
+                        pending_prompt,
+                        products,
+                        attached_product_ids=pending_ids,
+                        append_user_message=False,
+                    )
+            st.session_state.pop("_pending_chat_prompt", None)
+            st.session_state.pop("_pending_attached_ids", None)
+            st.session_state["_pending_clear_selection"] = True
+            st.session_state["_chat_scroll_nonce"] = st.session_state.get("_chat_scroll_nonce", 0) + 1
+            st.rerun()
+
+    if scroll_nonce := st.session_state.get("_chat_scroll_nonce"):
+        _scroll_chat_box_to_bottom(scroll_nonce)
 
     # 2. 下拉商品選取區
     _render_product_picker(products)
@@ -203,8 +250,30 @@ def render_chat_page(products):
         if chosen_names
         else "輸入問題，例如：魚油跟抗凝血藥可以一起吃嗎？"
     )
-    prompt = st.chat_input(placeholder_text, key="chat_page_input")
+    prompt = st.chat_input(placeholder_text, key="chat_page_input", disabled=bool(pending_prompt))
     if prompt:
-        execute_query(prompt, products, attached_product_ids=chosen_ids)
-        st.session_state["_pending_clear_selection"] = True
+        q = prompt.strip()
+        if not q:
+            st.session_state["chat_error"] = "⚠️ 請先輸入問題再送出。"
+            st.rerun()
+
+        attached_ids = list(chosen_ids)
+        product_map = {str(p.get("id")): p for p in products if p.get("id") is not None}
+        attached_names = [
+            product_map[pid].get("name") or pid
+            for pid in attached_ids
+            if pid in product_map
+        ]
+        display_parts = []
+        if attached_names:
+            prod_list = "\n\n".join(f"\u3000\u3000• {name}" for name in attached_names)
+            display_parts.append(f"🎯 **針對以下商品詢問：**\n\n{prod_list}")
+        display_parts.append(f"💬 **我的問題：**\n{q}")
+
+        st.session_state.chat_messages.append(
+            {"role": "user", "content": "\n\n".join(display_parts)}
+        )
+        st.session_state["_pending_chat_prompt"] = q
+        st.session_state["_pending_attached_ids"] = attached_ids
+        st.session_state["_chat_scroll_nonce"] = st.session_state.get("_chat_scroll_nonce", 0) + 1
         st.rerun()
