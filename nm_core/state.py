@@ -85,7 +85,7 @@ def clear_chat(products=None):
     st.session_state.pop("_pending_attached_ids", None)
     st.session_state.pop("_pending_clear_selection", None)
     st.session_state.pop("chat_error", None)
-
+    st.session_state.pop("_chat_scroll_nonce", None)
 
 def ensure_chat_state():
     env_endpoint = settings()
