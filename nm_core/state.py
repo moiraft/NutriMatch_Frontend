@@ -58,15 +58,17 @@ def apply_pending_clear_selection(products):
         clear_selected_products(products, hide_picker=False)
 
 
-def clear_chat():
+def clear_chat(products=None):
+    reset_checkbox_states(products)
     st.session_state["chat_messages"] = []
     st.session_state["chat_session"] = str(uuid4())
     st.session_state["chat_selected_ids"] = []
     st.session_state["chat_recommended_ids"] = []
     st.session_state["chat_picker_mode"] = None
     st.session_state["chat_picker_page"] = 0
+    st.session_state.pop("_pending_chat_prompt", None)
+    st.session_state.pop("_pending_attached_ids", None)
     st.session_state.pop("chat_error", None)
-
 
 def ensure_chat_state():
     env_endpoint = settings()
