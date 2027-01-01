@@ -159,7 +159,7 @@ def render_chat_page(products):
     pending_prompt = st.session_state.get("_pending_chat_prompt")
 
     # 1. 固定高度對話歷史區域
-    chat_box = st.container(height=560, border=True)
+    chat_box = st.container(height=560, border=True, key=f"chat_box_{st.session_state.get('chat_session', 'default')}")
     with chat_box:
         if not st.session_state.chat_messages and not pending_prompt:
             with st.chat_message("assistant", avatar="🌿"):
